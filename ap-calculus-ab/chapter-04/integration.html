@@ -67,5 +67,5 @@ for(let i=0;i<n;i++){let y=((i+m)*h)**2;sum+=h*y;r.curve(()=>y,i*h,(i+1)*h,blue,
 let b=+el('b').value;signed('rate',b);let a=chart('area',0,8,0,7,1,'Accumulated change A(x)');a.curve(A,0,8,purple);a.line(b,0,b,A(b),green,2);a.dot(b,A(b),purple);a.end();el('oa').value='x = '+b+'   •   A(x) = '+A(b)+'   •   A′(x) = '+f(b)}
 signed('signed',8);draw();document.querySelectorAll('input,select').forEach(e=>e.oninput=draw);
 function jump(){let a=el(location.hash.slice(1));if(a&&a.tagName==='ARTICLE'){a.querySelector('details').open=true;a.scrollIntoView()}}
-window.onhashchange=jump;document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>el(a.hash.slice(1)).querySelector('details').open=true);jump()if(['family','rect','signed','rate','area'].every(id=>el(id).querySelector('svg'))){document.querySelectorAll('.live').forEach(e=>e.hidden=false);document.querySelectorAll('.backup').forEach(e=>e.hidden=true)}
+window.onhashchange=jump;document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>el(a.hash.slice(1)).querySelector('details').open=true);jump();if(['family','rect','signed','rate','area'].every(id=>el(id).querySelector('svg'))){document.querySelectorAll('.live').forEach(e=>e.hidden=false);document.querySelectorAll('.backup').forEach(e=>e.hidden=true)}
 </script></body></html>
