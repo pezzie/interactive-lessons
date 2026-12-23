@@ -119,7 +119,9 @@
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mfrac><mi mathvariant="normal">d</mi><mi mathvariant="normal">dt</mi></mfrac><mi>s</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mi>v</mi><mo>(</mo><mi>t</mi><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mfrac><mi mathvariant="normal">d</mi><mi mathvariant="normal">dt</mi></mfrac><mi>v</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mi>a</mi><mo>(</mo><mi>t</mi><mo>)</mo></math>
 <p>Read the equations backward. Starting with acceleration, we can recover velocity, then position. We keep the familiar lowercase motion symbols throughout.</p>
 <h3>1 · What do we know at the start?</h3>
-<p>Watch the cart for four seconds. The origin is a mark on the track. Right is positive. The cart starts 3 meters to the right of the origin and travels left at 4 meters per second. Its velocity increases by 2 meters per second every second.</p><figure id="trackLab">
+<p>The origin is the 0-meter mark. Right is positive and left is negative.</p>
+<p>At <b>0 seconds</b>, the cart is 3 meters to the right of the origin. Its <b>initial velocity</b> is −4 m/s. That means it is moving left at 4 m/s at the instant we start the clock.</p>
+<p>Its velocity starts changing <b>immediately</b>. For all four seconds, the acceleration is constant at +2 m/s². The velocity increases steadily by 2 m/s each second, including during the very first second.</p><figure id="trackLab">
 <figcaption><b>Before pressing Play</b>, predict whether the cart will speed up or slow down in the first second.</figcaption>
 <svg viewBox="0 0 760 192" role="img" aria-label="A cart on a track from negative two to positive four meters. The dot on the cart marks its center." style="font:20px Arial;fill:#15384b">
 <rect width="760" height="192" rx="14" fill="white"/>
@@ -137,9 +139,22 @@
 <g transform="translate(-26 96)"><g id="wheelA"><circle r="13" fill="#16364b"/><circle r="8" fill="#e6f4fa"/><path d="M0 -8V8M-8 0H8" stroke="#527989" stroke-width="2"/><circle r="3" fill="#11344c"/></g></g>
 <g transform="translate(26 96)"><g id="wheelB"><circle r="13" fill="#16364b"/><circle r="8" fill="#e6f4fa"/><path d="M0 -8V8M-8 0H8" stroke="#527989" stroke-width="2"/><circle r="3" fill="#11344c"/></g></g>
 </g></svg>
-<div class="trackControls"><button id="playCart" type="button">Play</button><button id="resetCart" type="button">Reset</button><label>Time (s) <input id="trackTime" type="range" min="0" max="4" step=".25" value="0"></label></div>
+<div class="trackControls"><button id="playCart" type="button">Play</button><button id="resetCart" type="button">Reset</button><button type="button" id="firstSecond">Show 1 second</button><label>Time (s) <input id="trackTime" type="range" min="0" max="4" step=".25" value="0"></label></div>
 <output id="cartInfo" aria-live="off"></output>
-<small>Follow the red marker. Pause or drag the slider to inspect a moment. The graphs below follow the same clock.</small></figure>
+<small>Watch the velocity as the red marker moves. Choose <b>Show 1 second</b> to pause at exactly one second. The graphs below follow the same clock.</small></figure>
+<details><summary>Why isn’t the cart at −1 meter after one second?</summary><div class="explain">
+<p><b>What would it take to reach −1 meter?</b> Starting at 3 meters and moving 4 meters left would put the cart there. Using −4 m/s to calculate that distance assumes the cart keeps its starting velocity for the entire second.</p>
+<p><b>What actually happens?</b> Use the slider to compare these three moments.</p>
+<table><thead><tr><th scope="col">Time (s)</th><th scope="col">Velocity (m/s)</th><th scope="col">Speed (m/s)</th></tr></thead><tbody>
+<tr><td>0</td><td>−4</td><td>4</td></tr><tr><td>0.5</td><td>−3</td><td>3</td></tr><tr><td>1</td><td>−2</td><td>2</td></tr></tbody></table>
+<p>The velocity is negative throughout that second, so the cart keeps moving left. Its velocity gets closer to zero, so its <b>speed decreases</b>.</p>
+<p><b>How far left does it move?</b> Because acceleration is constant, velocity changes at a steady rate. Its average over this second is halfway between the starting and ending velocities.</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><msub><mi>v</mi><mtext>avg</mtext></msub><mo>=</mo><mfrac><mrow><mo>−</mo><mn>4</mn><mo>+</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></mfrac><mo>=</mo><mo>−</mo><mn>3</mn><mtext> m/s</mtext></math>
+<p>In one second the cart moves 3 meters left. Starting 3 meters to the right of the origin, it reaches the origin.</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>s</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>3</mn><mtext> m</mtext><mo>−</mo><mn>3</mn><mtext> m</mtext><mo>=</mo><mn>0</mn><mtext> m</mtext></math>
+<p><b>Is it stopped?</b> Look at the velocity reading. At 1 second the cart is still moving left at 2 m/s. It reaches −1 meter at 2 seconds, when its velocity reaches zero.</p>
+</div></details>
+<h3>Translate the starting information into symbols</h3>
 <table><thead><tr><th>Given</th><th>In symbols</th><th>Units</th></tr></thead><tbody>
 <tr><td>Constant acceleration</td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="inlineMath"><mi>a</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>2</mn></math></td><td>m/s²</td></tr>
 <tr><td>Initial velocity</td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="inlineMath"><mi>v</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>4</mn></math></td><td>m/s</td></tr>
@@ -215,7 +230,7 @@ const number=x=>String(+x.toFixed(4)).replace('-','−');
 const direction=t===2?'at rest':t<2?'moving left':'moving right';
 el('carBody').setAttribute('transform','translate('+(280+100*pos(t))+' 0)');
 for(const id of ['wheelA','wheelB'])el(id).setAttribute('transform','rotate('+((pos(t)-3)*100/13*180/Math.PI)+')');
-el('cartInfo').value=t.toFixed(2)+' s · Position '+number(pos(t))+' m · '+direction;
+el('cartInfo').value=t.toFixed(2)+' s · Position '+number(pos(t))+' m · Velocity '+number(vel(t))+' m/s · '+direction;
 el('motion').value=t+' s · '+number(pos(t))+' m · '+number(vel(t))+' m/s · 2 m/s² · '+direction;
 for(const [id,name,fn,color,lo,hi,ticks] of [
  ['pos','Position s(t) · m',pos,blue,-1.5,3.5,[-1,0,1,2,3]],
@@ -315,7 +330,7 @@ function stop(){
 }
 function seek(t){render(t);stop()}
 topTime.oninput=lower.oninput=e=>seek(+e.target.value);
-el('resetCart').onclick=()=>seek(0);
+el('resetCart').onclick=()=>seek(0);el('firstSecond').onclick=()=>seek(1);
 play.onclick=()=>{
  if(frame!==null){stop();return}
  if(current===4)render(0);
