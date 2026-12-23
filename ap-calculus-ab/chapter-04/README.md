@@ -10,4 +10,3 @@ Interactive learning resources covering:
 - Definite integrals
 - Fundamental Theorem of Calculus
 - Net change and motion
-- Integration techniques
