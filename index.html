@@ -1,5 +1,28 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interactive Lessons | Mathematics and Computer Science</title><link rel="stylesheet" href="assets/styles/courses.css"></head>
-<body class="teal"><main><header>Mathematics &amp; Computer Science</header><h1>Interactive Lessons</h1><nav aria-label="Courses"><a class="entry teal" href="ap-calculus-ab/"><div><h2>AP Calculus AB</h2><span>Foundations of Integration</span></div><b aria-hidden="true">→</b></a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interactive Lessons | Mathematics and Computer Science</title><link rel="stylesheet" href="assets/styles/courses.css"><style>
+.entry.directory{display:block}
+.course-link{display:flex;gap:16px;align-items:center;justify-content:space-between;text-decoration:none}
+.course-link:hover h2{text-decoration:underline;text-decoration-thickness:1px}
+.course-link .action{color:var(--ink);font-size:.96rem;font-weight:650;white-space:nowrap}
+.directory details{margin-top:18px;border-top:1px solid #d8e4e9}
+.directory summary{cursor:pointer;color:var(--ink);font-weight:600;padding:14px 0 4px}
+.directory summary:focus-visible{outline:3px solid #bc6812;outline-offset:3px}
+.directory ul{list-style:none;margin:8px 0 0;padding:0 0 0 1.25rem}
+.directory li a{display:inline-block;padding:6px 0;color:#075c83}
+@media(max-width:620px){.course-link{flex-direction:column;align-items:flex-start;gap:9px}.directory ul{padding-left:.5rem}}
+</style></head>
+<body class="teal"><main><header>Mathematics &amp; Computer Science</header><h1>Interactive Lessons</h1><nav aria-label="Courses">
+<section class="entry teal directory" aria-labelledby="calc-title">
+  <a class="course-link" href="ap-calculus-ab/">
+    <div><h2 id="calc-title">AP Calculus AB</h2><span>Limits, differentiation, integration, and applications.</span></div>
+    <span class="action">Explore course →</span>
+  </a>
+  <details>
+    <summary>Browse interactive companions</summary>
+    <ul>
+      <li><a href="ap-calculus-ab/foundations-of-integration/">Foundations of Integration</a></li>
+    </ul>
+  </details>
+</section>
 <a class="entry blue" href="data-structures/"><div><h2>Data Structures &amp; Algorithms</h2><span>In preparation</span></div><b aria-hidden="true">→</b></a>
 <a class="entry purple" href="artificial-intelligence/"><div><h2>Artificial Intelligence</h2><span>In preparation</span></div><b aria-hidden="true">→</b></a></nav></main></body></html>
