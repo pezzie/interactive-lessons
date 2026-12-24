@@ -2,8 +2,27 @@
 /* Shared mathematical typography for all twelve lessons. */
 :root{--math-face:"Cambria Math","STIX Two Math","Latin Modern Math",math,"Times New Roman",serif}
 math,.eq,.mathVar,#kind,#of,#oa{font-family:var(--math-face)}
-.mathVar,math mi:not([mathvariant="normal"]){font-family:var(--math-face);font-style:italic;text-transform:none;font-weight:400}
+.mathVar,math mi:not([mathvariant="normal"]){font-family:var(--math-face);font-style:italic;font-weight:400}
+@supports (text-transform:math-auto){
+.mathVar,math mi:not([mathvariant="normal"]){font-style:normal;text-transform:math-auto}
+}
 math mi[mathvariant="normal"],math mtext,math mn,math mo,svg tspan:not(.mathVar){font-style:normal}
+/* Item 1 preview: preserve mathematical typography and dimensions. */
+#ch4s1{border-color:transparent;border-radius:0;outline:none;box-shadow:inset 0 1px #ccd8dd,inset 0 -1px #ccd8dd;color:#152e3b}
+#ch4s1>small{color:#53646e;letter-spacing:.015em;font-weight:500}
+#ch4s1>details>summary{font:700 clamp(1.48rem,4vw,1.85rem)/1.25 Georgia,serif;letter-spacing:-.02em;color:#152e3b}
+#ch4s1 summary{list-style:none;position:relative;padding-right:30px}
+#ch4s1 summary::-webkit-details-marker{display:none}
+#ch4s1 summary:after{content:"";position:absolute;right:6px;top:calc(50% - 7px);width:9px;height:9px;border:solid #49606a;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ch4s1 details[open]>summary:after{transform:translateY(5px) rotate(225deg)}
+#ch4s1 summary:hover{color:#066761;text-decoration:underline;text-underline-offset:4px}
+#ch4s1 h3{margin:2rem 0 .55rem;color:#152e3b}
+#ch4s1 h3+p{margin-top:.5rem}
+#ch4s1 .task,#ch4s1 aside{background:#f5f9f8;border-left-color:transparent;border-radius:0;box-shadow:inset 2px 0 #508d86}
+#ch4s1 .task{background:white;box-shadow:inset 2px 0 #9bb4ba}
+#ch4s1 .eq,#ch4s1 math[display="block"]{background:transparent}
+#ch4s1 figure{background:#f7f9fa;border-radius:0}
+#ch4s1 details details{border-color:#d8e1e4}
 </style><body><main id="top"><header><small>AP CALCULUS AB &nbsp; / &nbsp; INTERACTIVE COMPANION</small><h1>Foundations of Integration</h1>From antiderivatives to the accumulation of change</header><p><a href="../#topics">← Browse AP Calculus AB topics</a></p><p><b>Start with your class notes.</b> Choose the section you just studied.  Close your notes, sketch or solve on paper, then open a hint if needed. After checking, explain why your method works.</p><nav><div><b>I · Antiderivatives and Indefinite Integrals</b><a href="#ch4s1">1 &nbsp;One derivative, many curves</a><a href="#ch4s2">2 &nbsp;From notation to a particular solution</a><a href="#ch4s3">3 &nbsp;Build and use the power rule</a><a href="#ch4s4">4 &nbsp;Beyond the power rule</a><a href="#ch4s5">5 &nbsp;Motion · Acceleration, velocity, and position</a></div><div><b>II · Area and Accumulation</b><a href="#ch4s6">6 &nbsp;Turn a rate into a quantity</a><a href="#ch4s7">7 &nbsp;Read a table with unequal intervals</a><a href="#ch4s8">8 &nbsp;From a sum to a definite integral</a><a href="#ch4s9">9 &nbsp;Separate signed change from area</a></div><div><b>III · The Fundamental Theorem of Calculus</b><a href="#ch4s10">10 &nbsp;FTC I · Evaluate a definite integral</a><a href="#ch4s11">11 &nbsp;FTC II · Read a changing upper bound</a><a href="#ch4s12">12 &nbsp;Net change · Return to motion</a></div></nav><h2>Antiderivatives and Indefinite Integrals</h2><article id="ch4s1"><small>Class notes §4.1 · AP 6.8</small><details open><summary>1 &nbsp; One derivative, many curves</summary><h3>1 · Start with a derivative you know</h3>
 <p>If <span class="mathVar">F</span>(<span class="mathVar">x</span>) = <span class="mathVar">x</span>², the power rule gives <span class="mathVar">F</span>′(<span class="mathVar">x</span>) = 2<span class="mathVar">x</span>. Now imagine you know only the derivative. Can you recover the exact curve you started with?</p>
 <p class="task"><b>Try it on paper.</b> Differentiate <span class="mathVar">x</span>² + 3 and <span class="mathVar">x</span>² − 5. Circle the part of each expression that disappears. Sketch both curves alongside <span class="mathVar">y</span> = <span class="mathVar">x</span>².</p>
