@@ -1,18 +1,5 @@
-# AP Calculus AB
+# Foundations of Integration
 
-## Chapter 4 — Integration
+[Open the companion](https://pezzie.github.io/interactive-lessons/ap-calculus-ab/foundations-of-integration/) · [View topics and authorship](../foundations-of-integration/README.md)
 
-Interactive learning resources covering:
-
-- Antiderivatives and indefinite integrals
-- Area and accumulation
-- Riemann sums
-- Definite integrals
-- Fundamental Theorem of Calculus
-- Net change and motion
-
-## Authorship
-
-Instructional design and mathematical content by Angel Perez-Gerena. Developed with assistance from artificial intelligence.
-
-© 2026 Angel Perez-Gerena. Educational use and sharing with attribution are welcome.
+This folder preserves existing Canvas links and bookmarks.
