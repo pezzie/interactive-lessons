@@ -1,13 +1,36 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AP Calculus AB | Interactive Lessons</title><link rel="stylesheet" href="../assets/styles/courses.css"></head>
-<body class="teal"><main><header><a href="../">← All courses</a></header><h1>AP Calculus AB</h1>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP Calculus AB | Interactive Lessons</title>
+<link rel="stylesheet" href="../assets/styles/courses.css">
 <style>
-section{padding:clamp(16px,4vw,34px);background:white;border:1px solid #cedce2;border-top:5px solid var(--ink);border-radius:10px}section h2{font-size:clamp(1.65rem,4vw,2.2rem)}section p{margin:8px 0 18px}.open{display:inline-block;background:var(--ink);color:white;padding:11px 17px;border-radius:6px;text-decoration:none;font-weight:650;margin-bottom:20px}.open:hover{text-decoration:underline}details{border-top:1px solid #cedce2}summary{padding:16px 0;cursor:pointer;color:var(--ink);font-weight:650}summary:focus-visible{outline:3px solid #bc681a}ol{margin:0 0 20px;padding-left:2em}li{padding:5px 0 5px 4px}li::marker{color:#496374}li a{color:#075c83}li a:hover{color:var(--ink)}details:target{scroll-margin:15px}
-section h2{margin-top:6px}section small{letter-spacing:.06em;text-transform:uppercase;font-size:.78rem}h3{font:600 1.14rem/1.35 system-ui;margin:12px 0 6px;color:#123449}ol{padding-left:1.8rem;margin-bottom:26px}li{padding:10px 0 10px 5px;border-bottom:1px solid #e2eaee}li:last-child{border:none}li div{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:baseline}li span{font-size:.85rem;color:#486173;font-variant-numeric:tabular-nums;white-space:nowrap}li a{text-decoration-thickness:1px}li::marker{font-size:.9rem}summary{font-size:1rem}h1{margin:32px 0 24px}@media(max-width:650px){li div{grid-template-columns:1fr;gap:3px}main{padding-inline:14px}li span{white-space:normal}h1{font-size:2.1rem}section h2{font-size:1.6rem}}
-.cols,li div{display:grid;grid-template-columns:minmax(0,1fr) 8rem 10rem;gap:14px}.cols{padding:8px 0 7px calc(1.8rem + 5px);font-size:.85rem;color:#486173;font-weight:650;border-bottom:1px solid #cedce2}li em{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;font-style:normal}@media(max-width:760px){.cols{display:none}li div{display:flex;flex-wrap:wrap;gap:3px 16px}li a{width:100%}li span{white-space:normal}li em{position:static;clip-path:none;font-weight:600}} </style>
-<p style="color:var(--ink);font-weight:650;margin:0 0 14px">Browse interactive companions</p><section><h2>Foundations of Integration</h2><p>From antiderivatives to the accumulation of change</p>
-<a class="open" href="foundations-of-integration/">Open interactive companion →</a>
-<details id="topics" open><summary>Explore topics by section</summary><h3>Recovering functions</h3>
+body{background:white;color:#152e3b;font-size:16px}
+main{max-width:940px;padding:clamp(24px,5vw,56px) clamp(20px,5vw,48px)}
+a{color:#066761;text-decoration:none}a:hover,a:focus-visible{text-decoration:underline}
+nav{font-size:.94rem}h1{margin:clamp(32px,5vw,54px) 0 6px;font-size:clamp(2.45rem,6vw,3.8rem)}
+main>p{margin:0 0 30px;color:#53646e;font-size:1.15rem}
+section{border-top:1px solid #cdd8dd;padding:24px 0 18px}section:last-of-type{border-bottom:1px solid #cdd8dd}
+h2{margin:0;font-size:clamp(1.45rem,4vw,1.85rem);letter-spacing:-.02em}
+button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:4px 36px 4px 0;position:relative;text-align:left;width:100%;cursor:pointer}
+button:after{content:"";position:absolute;right:9px;top:14px;width:10px;height:10px;border:solid #49606a;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+button[aria-expanded=true]:after{transform:translateY(5px) rotate(225deg)}
+button:hover{color:#066761}button:focus-visible{outline:3px solid #bc6812;outline-offset:4px}
+.subtitle{display:block;margin-top:7px;font:400 1rem/1.5 system-ui,sans-serif;letter-spacing:normal;color:#53646e}
+.open{display:inline-block;padding:9px 0;font-weight:600}
+h3{font-size:1.13rem;margin:24px 0 12px}
+.cols,li div{display:grid;grid-template-columns:minmax(0,1fr) 8rem 10rem;gap:14px;align-items:baseline}
+.cols,li span,li::marker{color:#50616b;font-size:.875rem;font-variant-numeric:tabular-nums}
+.cols{padding:0 0 7px 2rem;font-weight:600;border-bottom:1px solid #dce4e8}
+ol{margin:0;padding-left:1.75rem}li{padding:11px 0 11px .25rem;border-bottom:1px solid #edf0f2}li:last-child{border:0}
+em,.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;font-style:normal}
+@media(max-width:760px){.cols{display:none}li div{display:flex;flex-wrap:wrap;gap:4px 16px}li a{width:100%}li em{position:static;clip-path:none;width:auto;height:auto;font-weight:500}}
+@media(prefers-reduced-motion:reduce){button:after{transition:none}}
+</style></head>
+<body><main><nav><a href="../">← All courses</a></nav>
+<h1>AP Calculus AB</h1><p>Interactive companions</p>
+<section id="topics">
+<h2><button type="button" aria-expanded="true" aria-controls="integration-topics">Foundations of Integration<span class="subtitle">From antiderivatives to the accumulation of change</span><span class="sr">Browse 12 topics</span></button></h2>
+<a class="open" href="foundations-of-integration/">Open companion <span aria-hidden="true">↗</span></a>
+<div id="integration-topics"><h3>Recovering functions</h3>
 <div class="cols" aria-hidden="true"><span>Topic</span><span>Class notes</span><span>AP Classroom</span></div><ol start="1">
 <li><div><a href="foundations-of-integration/#ch4s1">Antiderivatives and families of curves</a><span><em>Class notes </em>§4.1</span><span><em>AP Classroom </em>6.8</span></div></li>
 <li><div><a href="foundations-of-integration/#ch4s2">Indefinite integrals, initial conditions, and particular solutions</a><span><em>Class notes </em>§4.1</span><span><em>AP Classroom </em>6.8, 7.2</span></div></li>
@@ -27,6 +50,16 @@ section h2{margin-top:6px}section small{letter-spacing:.06em;text-transform:uppe
 <li><div><a href="foundations-of-integration/#ch4s10">Fundamental Theorem of Calculus I and average value</a><span><em>Class notes </em>§4.4</span><span><em>AP Classroom </em>6.7, 8.1</span></div></li>
 <li><div><a href="foundations-of-integration/#ch4s11">Fundamental Theorem of Calculus II, accumulation functions, concavity, and the chain rule</a><span><em>Class notes </em>§4.4</span><span><em>AP Classroom </em>6.4–6.5</span></div></li>
 <li><div><a href="foundations-of-integration/#ch4s12">Net change, displacement, and total distance</a><span><em>Class notes </em>§4.4</span><span><em>AP Classroom </em>8.1–8.3</span></div></li>
-</ol></details>
-</section>
-<script>function showTopics(){if(location.hash==='#topics')document.getElementById('topics').open=true}window.addEventListener('hashchange',showTopics);showTopics()</script></main></body></html>
+</ol></div>
+</section></main>
+<script>
+for(const button of document.querySelectorAll('button[aria-controls]')){
+ const panel=document.getElementById(button.getAttribute('aria-controls'));
+ const section=button.closest('section');
+ function show(open){panel.hidden=!open;button.setAttribute('aria-expanded',String(open))}
+ function linked(){return location.hash==='#'+section.id}
+ show(linked());
+ button.addEventListener('click',()=>show(panel.hidden));
+ window.addEventListener('hashchange',()=>{if(linked())show(true)});
+}
+</script></body></html>
