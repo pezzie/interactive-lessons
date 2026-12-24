@@ -10,3 +10,9 @@ Interactive learning resources covering:
 - Definite integrals
 - Fundamental Theorem of Calculus
 - Net change and motion
+
+## Authorship
+
+Instructional design and mathematical content by Angel Perez-Gerena. Developed with assistance from artificial intelligence.
+
+© 2026 Angel Perez-Gerena. Educational use and sharing with attribution are welcome.
