@@ -7,22 +7,30 @@ math,.eq,.mathVar,#kind,#of,#oa{font-family:var(--math-face)}
 .mathVar,math mi:not([mathvariant="normal"]){font-style:normal;text-transform:math-auto}
 }
 math mi[mathvariant="normal"],math mtext,math mn,math mo,svg tspan:not(.mathVar){font-style:normal}
-/* Item 1 preview: preserve mathematical typography and dimensions. */
-#ch4s1{border-color:transparent;border-radius:0;outline:none;box-shadow:inset 0 1px #ccd8dd,inset 0 -1px #ccd8dd;color:#152e3b}
-#ch4s1>small{color:#53646e;letter-spacing:.015em;font-weight:500}
-#ch4s1>details>summary{font:700 clamp(1.48rem,4vw,1.85rem)/1.25 Georgia,serif;letter-spacing:-.02em;color:#152e3b}
-#ch4s1 summary{list-style:none;position:relative;padding-right:30px}
-#ch4s1 summary::-webkit-details-marker{display:none}
-#ch4s1 summary:after{content:"";position:absolute;right:6px;top:calc(50% - 7px);width:9px;height:9px;border:solid #49606a;border-width:0 2px 2px 0;transform:rotate(45deg)}
-#ch4s1 details[open]>summary:after{transform:translateY(5px) rotate(225deg)}
-#ch4s1 summary:hover{color:#066761;text-decoration:underline;text-underline-offset:4px}
-#ch4s1 h3{margin:2rem 0 .55rem;color:#152e3b}
-#ch4s1 h3+p{margin-top:.5rem}
-#ch4s1 .task,#ch4s1 aside{background:#f5f9f8;border-left-color:transparent;border-radius:0;box-shadow:inset 2px 0 #508d86}
-#ch4s1 .task{background:white;box-shadow:inset 2px 0 #9bb4ba}
-#ch4s1 .eq,#ch4s1 math[display="block"]{background:transparent}
-#ch4s1 figure{background:#f7f9fa;border-radius:0}
-#ch4s1 details details{border-color:#d8e1e4}
+/* Items 1–2 preview: preserve mathematical typography and dimensions. */
+:is(#ch4s1,#ch4s2){border-color:transparent;border-radius:0;outline:none;box-shadow:inset 0 1px #ccd8dd,inset 0 -1px #ccd8dd;color:#152e3b}
+:is(#ch4s1,#ch4s2)>small{color:#53646e;letter-spacing:.015em;font-weight:500}
+:is(#ch4s1,#ch4s2)>details>summary{font:700 clamp(1.48rem,4vw,1.85rem)/1.25 Georgia,serif;letter-spacing:-.02em;color:#152e3b}
+:is(#ch4s1,#ch4s2) summary{list-style:none;position:relative;padding-right:30px}
+:is(#ch4s1,#ch4s2) summary::-webkit-details-marker{display:none}
+:is(#ch4s1,#ch4s2) summary:after{content:"";position:absolute;right:6px;top:calc(50% - 7px);width:9px;height:9px;border:solid #49606a;border-width:0 2px 2px 0;transform:rotate(45deg)}
+:is(#ch4s1,#ch4s2) details[open]>summary:after{transform:translateY(5px) rotate(225deg)}
+:is(#ch4s1,#ch4s2) summary:hover{color:#066761;text-decoration:underline;text-underline-offset:4px}
+:is(#ch4s1,#ch4s2) h3{margin:2rem 0 .55rem;color:#152e3b}
+:is(#ch4s1,#ch4s2) h3+p{margin-top:.5rem}
+:is(#ch4s1,#ch4s2) .task,:is(#ch4s1,#ch4s2) aside{background:#f5f9f8;border-left-color:transparent;border-radius:0;box-shadow:inset 2px 0 #508d86}
+:is(#ch4s1,#ch4s2) .task{background:white;box-shadow:inset 2px 0 #9bb4ba}
+:is(#ch4s1,#ch4s2) .eq,:is(#ch4s1,#ch4s2) math[display="block"]{background:transparent}
+:is(#ch4s1,#ch4s2) figure{background:#f7f9fa;border-radius:0}
+:is(#ch4s1,#ch4s2) details details{border-color:#d8e1e4}
+
+#ch4s2 summary{line-height:1.4}
+#ch4s2 li{margin-bottom:.65em}
+#ch4s2 :is(th,td){border:0;border-bottom:1px solid #d8e1e4;padding:12px 8px}
+#ch4s2 th{color:#53646e;background:transparent;font-weight:600}
+#ch4s2 tr>:first-child{text-align:left}
+#ch4s2 tr>:last-child{white-space:nowrap}
+#ch4s2 a{color:#066761;text-underline-offset:4px}
 .mathVar.fnGap,.primeGap{padding-right:.08em}
 svg .mathVar.fnGap{letter-spacing:.08em}
 .mathEnd{padding-inline-start:.075em}
@@ -69,7 +77,7 @@ svg .mathVar.fnGap{letter-spacing:.08em}
 <h3>How do we ask for the whole family?</h3>
 <p>The <b>indefinite integral</b> is a way to write “find all antiderivatives.” Read the left side aloud as “the integral of three <span class="mathVar">x</span> squared minus three with respect to <span class="mathVar">x</span><span class="mathEnd">.</span>”</p>
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo>∫</mo><mo>(</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>)</mo><mspace width=".2em"/><mi mathvariant="normal">d</mi><mi>x</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mi>C</mi></math>
-<ul><li><b>∫</b> tells us to integrate.</li><li><b>3<span class="mathVar">x</span>² − 3</b> is the <b>integrand</b>. Here it gives the slope we know.</li><li><b>dx</b> tells us that <span class="mathVar">x</span> is the variable of integration.</li><li><b><span class="mathVar">C</span></b> can be any real constant. Each choice selects one vertical position for the curve.</li></ul>
+<ul><li><b>∫</b> tells us to integrate.</li><li><b>3<span class="mathVar">x</span>² − 3</b> is the <b>integrand</b>. Here it gives the slope we know.</li><li><math class="inlineMath"><mi mathvariant="normal">d</mi><mi>x</mi></math> tells us that <span class="mathVar">x</span> is the variable of integration.</li><li><b><span class="mathVar">C</span></b> can be any real constant. Each choice selects one vertical position for the curve.</li></ul>
 <p>In general, if <span class="mathVar fnGap">F</span><span class="primeGap">′</span>(<span class="mathVar">x</span>) = <span class="mathVar fnGap">f</span>(<span class="mathVar">x</span>) on an interval, then</p>
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo>∫</mo><mi>f</mi><mspace width="0.08em"/><mo>(</mo><mi>x</mi><mo>)</mo><mspace width=".2em"/><mi mathvariant="normal">d</mi><mi>x</mi><mo>=</mo><mi>F</mi><mspace width="0.08em"/><mo>(</mo><mi>x</mi><mo>)</mo><mo>+</mo><mi>C</mi></math>
 <p>Lowercase <span class="mathVar">f</span> gives the slope. Capital <span class="mathVar">F</span> names one antiderivative. <span class="mathVar fnGap">F</span>(<span class="mathVar">x</span>) + <span class="mathVar">C</span> describes the entire family on that interval.</p>
