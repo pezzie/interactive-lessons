@@ -7,30 +7,30 @@ math,.eq,.mathVar,#kind,#of,#oa{font-family:var(--math-face)}
 .mathVar,math mi:not([mathvariant="normal"]){font-style:normal;text-transform:math-auto}
 }
 math mi[mathvariant="normal"],math mtext,math mn,math mo,svg tspan:not(.mathVar){font-style:normal}
-/* Items 1–4 preview: preserve mathematical typography and dimensions. */
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4){border-color:transparent;border-radius:0;outline:none;box-shadow:inset 0 1px #ccd8dd,inset 0 -1px #ccd8dd;color:#152e3b}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4)>small{color:#53646e;letter-spacing:.015em;font-weight:500}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4)>details>summary{font:700 clamp(1.48rem,4vw,1.85rem)/1.25 Georgia,serif;letter-spacing:-.02em;color:#152e3b}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) summary{list-style:none;position:relative;padding-right:30px}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) summary::-webkit-details-marker{display:none}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) summary:after{content:"";position:absolute;right:6px;top:calc(50% - 7px);width:9px;height:9px;border:solid #49606a;border-width:0 2px 2px 0;transform:rotate(45deg)}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) details[open]>summary:after{transform:translateY(5px) rotate(225deg)}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) summary:hover{color:#066761;text-decoration:underline;text-underline-offset:4px}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) h3{margin:2rem 0 .55rem;color:#152e3b}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) h3+p{margin-top:.5rem}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) .task,:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) aside{background:#f5f9f8;border-left-color:transparent;border-radius:0;box-shadow:inset 2px 0 #508d86}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) .task{background:white;box-shadow:inset 2px 0 #9bb4ba}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) .eq,:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) math[display="block"]{background:transparent}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) figure{background:#f7f9fa;border-radius:0}
-:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4) details details{border-color:#d8e1e4}
+/* Items 1–5 preview: preserve mathematical typography and dimensions. */
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5){border-color:transparent;border-radius:0;outline:none;box-shadow:inset 0 1px #ccd8dd,inset 0 -1px #ccd8dd;color:#152e3b}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5)>small{color:#53646e;letter-spacing:.015em;font-weight:500}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5)>details>summary{font:700 clamp(1.48rem,4vw,1.85rem)/1.25 Georgia,serif;letter-spacing:-.02em;color:#152e3b}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) summary{list-style:none;position:relative;padding-right:30px}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) summary::-webkit-details-marker{display:none}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) summary:after{content:"";position:absolute;right:6px;top:calc(50% - 7px);width:9px;height:9px;border:solid #49606a;border-width:0 2px 2px 0;transform:rotate(45deg)}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) details[open]>summary:after{transform:translateY(5px) rotate(225deg)}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) summary:hover{color:#066761;text-decoration:underline;text-underline-offset:4px}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) h3{margin:2rem 0 .55rem;color:#152e3b}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) h3+p{margin-top:.5rem}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) .task,:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) aside{background:#f5f9f8;border-left-color:transparent;border-radius:0;box-shadow:inset 2px 0 #508d86}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) .task{background:white;box-shadow:inset 2px 0 #9bb4ba}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) .eq,:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) math[display="block"]{background:transparent}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) figure{background:#f7f9fa;border-radius:0}
+:is(#ch4s1,#ch4s2,#ch4s3,#ch4s4,#ch4s5) details details{border-color:#d8e1e4}
 
-:is(#ch4s2,#ch4s3,#ch4s4) summary{line-height:1.4}
-:is(#ch4s2,#ch4s3,#ch4s4) li{margin-bottom:.65em}
-:is(#ch4s2,#ch4s3,#ch4s4) :is(th,td){border:0;border-bottom:1px solid #d8e1e4;padding:12px 8px}
-:is(#ch4s2,#ch4s3,#ch4s4) th{color:#53646e;background:transparent;font-weight:600}
+:is(#ch4s2,#ch4s3,#ch4s4,#ch4s5) summary{line-height:1.4}
+:is(#ch4s2,#ch4s3,#ch4s4,#ch4s5) li{margin-bottom:.65em}
+:is(#ch4s2,#ch4s3,#ch4s4,#ch4s5) :is(th,td){border:0;border-bottom:1px solid #d8e1e4;padding:12px 8px}
+:is(#ch4s2,#ch4s3,#ch4s4,#ch4s5) th{color:#53646e;background:transparent;font-weight:600}
 #ch4s2 tr>:first-child{text-align:left}
 #ch4s2 tr>:last-child{white-space:nowrap}
-:is(#ch4s2,#ch4s3,#ch4s4) a{color:#066761;text-underline-offset:4px}
+:is(#ch4s2,#ch4s3,#ch4s4,#ch4s5) a{color:#066761;text-underline-offset:4px}
 #ch4s3 table{table-layout:fixed}
 #ch4s3 th,#ch4s3 td{text-align:center}
 #ch4s3 .explain h4{margin:1.5em 0 .5em;color:#066761}
@@ -40,6 +40,13 @@ math mi[mathvariant="normal"],math mtext,math mn,math mo,svg tspan:not(.mathVar)
 #ch4s4 .loglab label{font-weight:500}
 #ch4s4 .loglab output{color:#066761}
 #ch4s4 :is(td,th) math[display="block"]{margin:0;padding:4px 0}
+#ch4s5 #trackLab{background:#f7f9fa;padding:clamp(8px,2vw,16px)}
+#ch4s5 #trackLab small{font-weight:400;letter-spacing:normal;color:#53646e}
+#ch4s5 #trackLab button:not(#playCart){border-color:#9bb4ba}
+#ch4s5 #cartMath section{border-radius:0;border-top:1px solid #d8e1e4}
+#ch4s5 #motionPanel h3{margin:0}
+#ch4s5 .tableScroll :is(td,th){padding:10px 6px}
+#ch4s5 table math[display="block"]{margin:0;padding:4px 0}
 .mathVar.fnGap,.primeGap{padding-right:.08em}
 svg .mathVar.fnGap{letter-spacing:.08em}
 .mathEnd{padding-inline-start:.075em}
